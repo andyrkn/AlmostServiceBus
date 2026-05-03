@@ -1,3 +1,22 @@
+# Fork off - AlmostServiceBus
+
+Adds a number of features compared to the parent repo
+
+- Initial docker sample (see samples/SampleConfigDemo)
+- Passing config.json support as a volume to a container
+```
+ docker build <...> -t almostservicebus-emulator
+
+ docker run 
+    --rm -d -p 5672:5672 -p 15672:15672 
+    --name almostservicebus 
+    -v $(config-path):/ServiceBus_Emulator/ConfigFiles/Config.json:ro
+    almostservicebus-emulator 
+    -- --Port 5672 --DashboardPort 15672
+ ```
+
+# -
+
 <img width="2013" height="1421" alt="image" src="https://github.com/user-attachments/assets/65a33f77-94c3-4ff8-8124-9172c5778fdc" />
 
 
