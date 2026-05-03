@@ -1,0 +1,58 @@
+# Agents
+.claude
+.opencode
+.github
+.copilot
+docs/*
+
+# Git
+.git
+.gitignore
+
+# Build results
+**/[Dd]ebug/
+**/[Dd]ebugPublic/
+**/[Rr]elease/
+**/[Rr]eleases/
+**/x64/
+**/x86/
+**/[Aa][Rr][Mm]/
+**/[Aa][Rr][Mm]64/
+**/bld/
+**/[Bb]in/
+**/[Oo]bj/
+
+# VS
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# JetBrains
+**/[Rr]un/
+
+# User-specific
+*.csproj.user
+*.userprefs
+
+# Docs
+**/[Dd]ocs/
+**/README*
+
+# Docker
+.dockerignore
+
+# Misc
+*.log
+*.nupkg
+**/[Pp]ackages/
+*.dll
+*.exe
+
+# Testing
+external
+patches
+tests
+samples

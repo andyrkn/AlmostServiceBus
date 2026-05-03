@@ -3,6 +3,7 @@ using AlmostServiceBus.Core.Broker;
 using AlmostServiceBus.Core.Dashboard;
 using AlmostServiceBus.Core.Hosting;
 using AlmostServiceBus.Core.Management;
+using AlmostServiceBus.Host.Config;
 using Vite.AspNetCore;
 
 // Enable AMQPNetLite frame tracing for diagnostic builds. Set TRACE_AMQP=1 env var.
@@ -39,6 +40,7 @@ var internalAmqpPort = EmulatorInfrastructure.GetFreePort();
 
 var eventBus = new MessageEventBus();
 var registry = new NamespaceRegistry(eventBus);
+registry.LoadConfigFile();
 
 mgmtBuilder.WebHost.ConfigureKestrel(k =>
 {
